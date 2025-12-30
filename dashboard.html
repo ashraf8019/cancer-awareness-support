@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donation Dashboard - Cancer Awareness & Support</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Cancer Awareness & Support</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Dashboard Main Content -->
+    <main class="dashboard">
+        <div class="container">
+            <h2 class="page-title">Donation Tracking Dashboard</h2>
+            
+            <!-- Key Metrics -->
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-icon">💰</div>
+                    <div class="metric-content">
+                        <p class="metric-label">Total Donations</p>
+                        <p class="metric-value" id="totalDonations">$125,450</p>
+                        <p class="metric-change positive">+15% this month</p>
+                    </div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-icon">👥</div>
+                    <div class="metric-content">
+                        <p class="metric-label">Total Donors</p>
+                        <p class="metric-value" id="totalDonors">847</p>
+                        <p class="metric-change positive">+42 new donors</p>
+                    </div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-icon">📊</div>
+                    <div class="metric-content">
+                        <p class="metric-label">Avg Donation</p>
+                        <p class="metric-value" id="avgDonation">$148.12</p>
+                        <p class="metric-change neutral">Last update: Today</p>
+                    </div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-icon">🎯</div>
+                    <div class="metric-content">
+                        <p class="metric-label">Monthly Goal</p>
+                        <p class="metric-value">$150,000</p>
+                        <p class="metric-change positive">83.6% reached</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Section -->
+            <div class="charts-section">
+                <div class="chart-container">
+                    <h3>Donation Trends (Last 6 Months)</h3>
+                    <canvas id="trendChart"></canvas>
+                </div>
+
+                <div class="chart-container">
+                    <h3>Donation by Amount Range</h3>
+                    <canvas id="donationChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Donation Table -->
+            <div class="table-section">
+                <h3>Recent Donations</h3>
+                <div class="table-wrapper">
+                    <table class="donation-table">
+                        <thead>
+                            <tr>
+                                <th>Donor Name</th>
+                                <th>Amount</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Payment Method</th>
+                            </tr>
+                        </thead>
+                        <tbody id="donationTableBody">
+                            <!-- Populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Summary Stats -->
+            <div class="summary-section">
+                <h3>Campaign Summary</h3>
+                <div class="progress-bars">
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>December Campaign</span>
+                            <span class="progress-percentage">83.6%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 83.6%"></div>
+                        </div>
+                        <p class="progress-goal">Goal: $150,000 | Raised: $125,450</p>
+                    </div>
+
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>Research Fund</span>
+                            <span class="progress-percentage">65%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 65%"></div>
+                        </div>
+                        <p class="progress-goal">Goal: $80,000 | Raised: $52,000</p>
+                    </div>
+
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>Patient Support</span>
+                            <span class="progress-percentage">92%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 92%"></div>
+                        </div>
+                        <p class="progress-goal">Goal: $50,000 | Raised: $46,000</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Cancer Awareness & Support. All donations are tax-deductible.</p>
+            <p>Every donation makes a difference in the fight against cancer.</p>
+        </div>
+    </footer>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
